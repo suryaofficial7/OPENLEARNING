@@ -1,0 +1,78 @@
+===========================================
+🚀 NEXT.JS FULL TOPIC LIST (BASIC TO ADVANCED)
+===========================================
+
+👉 BASICS
+1. What is Next.js?
+2. Benefits of Next.js over Create React App
+3. Installation & Setup (npx create-next-app)
+4. Project Structure of Next.js
+5. Pages and File-based Routing
+6. Link Component and Client-side Navigation
+7. Static vs Dynamic Pages
+8. CSS and SCSS in Next.js
+9. Styling with Tailwind CSS in Next.js
+10. Assets and Public Folder
+11. Image Optimization with next/image
+12. Environment Variables in Next.js
+
+👉 INTERMEDIATE
+13. Layouts with _app.js and _document.js
+14. Dynamic Routing (e.g., /post/[id])
+15. Catch-all and Optional Catch-all Routes
+16. Pre-rendering: SSR and SSG
+17. Static Generation (getStaticProps)
+18. Dynamic Static Generation (getStaticPaths)
+19. Server-Side Rendering (getServerSideProps)
+20. API Routes in Next.js (creating backend endpoints)
+21. Built-in API handling (req, res)
+22. Redirects and Rewrites
+23. Custom 404 and Error Pages
+24. Head Tag Management using next/head
+25. Code Splitting and Lazy Loading
+26. Middleware (Next.js Edge Middleware)
+27. Image Loader Customization
+
+👉 ADVANCED
+28. Incremental Static Regeneration (ISR)
+29. Middleware for Authentication and Access Control
+30. Data Fetching Patterns
+31. Optimizing Lighthouse Score (Core Web Vitals)
+32. Working with CMS (Strapi, Sanity, Contentful)
+33. Authentication (JWT, Firebase, NextAuth.js)
+34. Authorization and RBAC in Next.js
+35. Deploying on Vercel
+36. Building Multi-language Sites (i18n support)
+37. Creating a Blog with Markdown (MDX support)
+38. Custom Webpack Configuration
+39. Using Redux / Zustand / Context API
+40. Using TanStack React Query
+41. Integrating with GraphQL (Apollo, urql)
+42. Serverless Functions in Next.js
+43. Using MongoDB / Prisma / PostgreSQL with Next.js
+44. Session Handling and Cookies
+45. Rate Limiting & Throttling API Routes
+46. Payment Gateway Integration (Stripe, Razorpay)
+
+👉 PROFESSIONAL / ENTERPRISE
+47. Creating a Design System with Storybook
+48. Component Testing (Jest, RTL)
+49. End-to-End Testing (Cypress, Playwright)
+50. Monorepo Setup with Turborepo
+51. Code Splitting and Bundle Optimization
+52. Advanced Routing Patterns
+53. Using getInitialProps (legacy support)
+54. Migrating from CRA to Next.js
+55. Building PWA with Next.js
+56. Static Site Export (next export)
+57. SEO Optimization Techniques
+58. Metadata API (Next.js 13+)
+59. App Router vs Pages Router (Next.js 13+)
+60. Server Actions and React Server Components
+
+BONUS:
+61. Building SaaS with Next.js
+62. Dashboard Panel Admin with Next.js
+63. E-commerce Site with Cart & Checkout
+64. Real-Time Apps (Socket.IO, Firebase)
+65. Combining Next.js with Tailwind + TypeScript + Prisma

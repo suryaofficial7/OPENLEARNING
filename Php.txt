@@ -1,0 +1,176 @@
+PHP FULL TOPIC LIST (BASIC TO ADVANCED)
+
+-------------------------
+🟢 BASIC PHP FUNDAMENTALS
+-------------------------
+
+1. What is PHP?
+2. PHP Syntax & Tags (<?php ... ?>)
+3. Variables and Data Types
+4. Constants
+5. echo vs print
+6. Comments in PHP
+7. Operators (Arithmetic, Assignment, Comparison, Logical)
+8. Type Casting and Type Juggling
+9. var_dump() and print_r()
+10. String Functions (strlen, strpos, substr, str_replace, etc.)
+11. Numbers (int, float, is_numeric)
+12. Arrays (indexed, associative, multidimensional)
+13. Array Functions (count, array_push, array_merge, etc.)
+14. if, else, elseif, switch
+15. Loops (for, foreach, while, do-while)
+16. include, include_once, require, require_once
+
+------------------------------
+🟡 INTERMEDIATE PHP CONCEPTS
+------------------------------
+
+17. Functions and Parameters
+18. Default and Return Values
+19. Global and Local Scope
+20. Superglobals ($_GET, $_POST, $_SERVER, $_FILES, $_SESSION, $_COOKIE, $_ENV, $_REQUEST)
+21. Form Handling (GET and POST)
+22. Data Validation and Sanitization
+23. Sessions in PHP
+24. Cookies in PHP
+25. Error Handling (try, catch, throw)
+26. File Handling (fopen, fread, fwrite, fclose, unlink)
+27. File Uploading
+28. Date and Time (date(), time(), strtotime())
+29. PHP Filters (filter_var)
+30. PHP with HTML and CSS
+31. PHP Redirects (header())
+32. Mail Function (mail())
+33. Regular Expressions (preg_match, preg_replace)
+34. JSON Handling (json_encode, json_decode)
+
+--------------------------
+🔴 ADVANCED PHP TOPICS
+--------------------------
+
+35. Object-Oriented Programming (OOP)
+36. Classes and Objects
+37. Constructors and Destructors
+38. Inheritance
+39. Access Modifiers (public, private, protected)
+40. Static Properties and Methods
+41. Interfaces and Abstract Classes
+42. Traits
+43. Namespaces
+44. Autoloading (spl_autoload_register)
+45. Dependency Injection
+
+-------------------------
+🗄️ PHP & DATABASE (MySQL)
+-------------------------
+
+46. MySQL Basics (Database, Table, CRUD)
+47. Connecting to MySQL using mysqli
+48. mysqli Procedural vs OOP
+49. 1.  Gulambhai s/o Valibhai Raje (since deceased)
+             Through his Legal Representatives (LRs):
+
+1(a). Smt. Rehmat w/o Gulamnabi Loriya, Age: 66 years,Occupation: Housewife.
+
+1(b). Hamza s/o Gulamnabi Loriya, Age: 45 years,
+   Occupation: __________.
+
+1(c). Abubakar s/o Gulamnabi Loriya, Age: 45 years,Occupation: __________.
+
+1(d). Imtiyaz s/o Gulamnabi Loriya, Age: 43 years,Occupation: __________.Address: Room No. 112, Building No. 6, Desai Road,Near Makka Masjid, Andheri (W), Mumbai – 400053.
+
+1(e). Sajeda Sufiyan Loriya, Age: 41 years,
+   Occupation: __________.
+
+1(f). Majeeda Akil Loriya, Age: 38 years, Occupation: __________.Address: Room No. 110, Building No. 6,“Monarch & Qureshi Building”, Veera Desai Road,Near Makka Masjid, Andheri (W), Mumbai – 400053.	…. Petitioner (Ori. Plaintiffs)
+
+
+-----------------------
+📦 PHP FILE SYSTEM / IO
+-----------------------
+
+57. is_file(), is_dir(), file_exists()
+58. Reading Files (file(), file_get_contents())
+59. Writing Files (file_put_contents())
+60. Scanning Directories (scandir())
+61. Working with CSV Files (fgetcsv, fputcsv)
+62. File Upload Validation and Storage
+
+----------------------------
+🛡️ PHP SECURITY CONCEPTS
+----------------------------
+
+63. Preventing SQL Injection (Prepared Statements)
+64. Cross-Site Scripting (XSS) Protection
+65. Cross-Site Request Forgery (CSRF)
+66. Hashing Passwords (password_hash, password_verify)
+67. HTTPS Redirects
+68. Session Hijacking Protection
+69. Filtering User Input
+
+---------------------------
+🧠 PHP MISC / POWERFUL TOOLS
+---------------------------
+
+70. PHP CLI (Command Line Interface)
+71. Composer (PHP Dependency Manager)
+72. Namespaces
+73. PHP 7/8 Features (null coalescing, arrow functions, match, union types)
+74. Anonymous Functions / Closures
+75. Callback Functions
+76. Generators (yield)
+77. Magic Methods (__construct, __get, __set, __call, __toString, etc.)
+78. Reflection API
+79. CURL in PHP
+80. Guzzle HTTP Client (for APIs)
+81. Session Management Best Practices
+
+-------------------------------
+🌐 PHP FOR WEB & APIs
+-------------------------------
+
+82. Building REST APIs in PHP
+83. Working with JSON APIs
+84. API Authentication (Token, JWT)
+85. PHP with AJAX
+86. PHP with jQuery / JavaScript
+87. PHP with Bootstrap/HTML Forms
+88. Handling API requests and responses
+89. CRUD App using PHP + MySQL
+
+-------------------------
+🧪 TESTING & DEBUGGING
+-------------------------
+
+90. Debugging with var_dump, print_r
+91. Logging (error_log)
+92. Setting up php.ini
+93. Error Reporting Levels
+94. Unit Testing (PHPUnit)
+95. Xdebug for PHP Debugging
+
+--------------------------
+📦 PHP FRAMEWORKS OVERVIEW
+--------------------------
+
+96. Laravel (Most Popular)
+97. CodeIgniter
+98. Symfony
+99. Slim Framework
+100. Laminas / Zend Framework
+101. Yii2
+
+--------------------------
+🚀 PHP PROJECT IDEAS
+--------------------------
+
+102. User Login & Registration System
+103. Contact Form with Email
+104. Blog or CMS
+105. CRUD System (Admin Panel)
+106. Online Store (Mini E-Commerce)
+107. File Manager / Image Gallery
+108. REST API for Mobile Apps
+109. Invoice Generator
+110. Student Management System
+

@@ -1,0 +1,250 @@
+JavaScript Full Topics List (Basic to Advanced)
+
+BASICS:
+1. Introduction to JavaScript
+2. How JavaScript Works
+3. Linking JavaScript to HTML
+4. JavaScript Syntax
+5. Comments in JavaScript
+6. Variables (var, let, const)
+7. Data Types (String, Number, Boolean, Null, Undefined, Symbol, BigInt)
+8. typeof Operator
+9. Type Conversion and Type Coercion
+10. Operators (Arithmetic, Assignment, Comparison, Logical, Bitwise)
+11. Pre/Post Increment & Decrement
+12. Ternary Operator
+13. String Methods and Properties
+14. Template Literals
+15. Numbers and Math Object
+16. Date and Time
+17. Alerts (alert, prompt, confirm)
+18. Input and Output
+
+CONTROL STRUCTURES:
+19. Conditional Statements (if, else, else if, switch)
+20. Loops (for, while, do...while)
+21. break and continue
+22. for...in loop
+23. for...of loop
+
+FUNCTIONS:
+24. Function Declaration
+25. Function Expression
+26. Arrow Functions
+27. Parameters and Arguments
+28. Return Statement
+29. Function Scope and Block Scope
+30. Default Parameters
+31. Rest Parameters
+32. Callback Functions
+33. Higher Order Functions
+34. Immediately Invoked Function Expression (IIFE)
+35. Recursion
+
+ARRAYS:
+36. Introduction to Arrays
+37. Array Indexing and Length
+38. Looping through Arrays
+39. Array Methods (push, pop, shift, unshift)
+40. splice(), slice(), concat()
+41. indexOf(), lastIndexOf()
+42. includes(), find(), findIndex()
+43. map(), filter(), reduce()
+44. sort(), reverse(), every(), some(), flat()
+
+OBJECTS:
+45. Creating Objects
+46. Object Properties and Methods
+47. Dot and Bracket Notation
+48. Nested Objects
+49. Object Destructuring
+50. Object.assign(), Object.keys(), Object.values(), Object.entries()
+51. Optional Chaining
+52. this Keyword
+53. Constructor Functions
+54. Object.create()
+
+ADVANCED FUNCTIONS & CONCEPTS:
+55. Closures
+56. Scope Chain
+57. Lexical Environment
+58. Execution Context
+59. Call Stack
+60. Hoisting
+61. Strict Mode
+62. bind(), call(), apply()
+63. Currying
+64. Memoization
+65. Debounce and Throttle
+66. Pure and Impure Functions
+
+CLASSES AND INHERITANCE:
+67. ES6 Classes
+68. Constructor Method
+69. Class Inheritance (extends, super)
+70. Getters and Setters
+71. Static Methods
+72. Private and Public Properties
+73. Prototype and Prototypal Inheritance
+
+ERROR HANDLING:
+74. try...catch
+75. throw Statement
+76. finally Block
+77. Error Object (name, message, stack)
+
+ASYNC JAVASCRIPT:
+78. Synchronous vs Asynchronous
+79. Callbacks
+80. Callback Hell
+81. Promises
+82. Promise Methods (then, catch, finally)
+83. Async and Await
+84. fetch API
+85. Error Handling in Async/Await
+
+DOM MANIPULATION:
+86. DOM Introduction
+87. Selecting Elements (getElementById, querySelector, etc.)
+88. Changing Text and HTML Content
+89. Changing Styles and Classes
+90. Creating and Removing Elements
+91. Appending and Inserting Elements
+92. Attributes and Data Attributes
+
+DOM EVENTS:
+93. Event Listeners
+94. Mouse Events (click, dblclick, mouseover, etc.)
+95. Keyboard Events
+96. Form Events
+97. Event Object
+98. Event Delegation
+99. Event Bubbling and Capturing
+100. Prevent Default Behavior
+
+BROWSER OBJECT MODEL (BOM):
+101. window Object
+102. navigator Object
+103. screen Object
+104. location Object
+105. history Object
+106. alert, prompt, confirm
+107. Timers (setTimeout, setInterval, clearInterval)
+
+STORAGE:
+108. Cookies
+109. localStorage
+110. sessionStorage
+111. JSON (parse and stringify)
+
+REGULAR EXPRESSIONS:
+112. RegExp Syntax
+113. Testing Patterns
+114. match(), search(), replace()
+115. Flags and Meta Characters
+
+ES6 AND BEYOND:
+116. let and const
+117. Template Literals
+118. Arrow Functions
+119. Default Parameters
+120. Rest and Spread Operators
+121. Destructuring Assignment
+122. for...of loop
+123. Enhanced Object Literals
+124. Modules (import/export)
+125. Symbols
+126. Generators
+127. Sets and Maps
+128. WeakSet and WeakMap
+129. Optional Chaining (?.)
+130. Nullish Coalescing Operator (??)
+
+DATA STRUCTURES & ALGORITHMS IN JS:
+131. Stack
+132. Queue
+133. Linked List
+134. Hash Table
+135. Tree and Binary Tree
+136. Graph
+137. Sorting Algorithms (Bubble, Merge, Quick, etc.)
+138. Searching Algorithms (Linear, Binary)
+139. Big O Notation Basics
+
+DESIGN PATTERNS:
+140. Module Pattern
+141. Factory Pattern
+142. Singleton Pattern
+143. Observer Pattern
+144. Revealing Module Pattern
+145. Mediator Pattern
+146. MVC Pattern
+
+SECURITY IN JS:
+147. XSS (Cross-Site Scripting)
+148. CSRF (Cross-Site Request Forgery)
+149. Content Security Policy
+150. Input Sanitization
+151. Secure Storage
+
+TOOLS AND UTILITIES:
+152. Babel
+153. Webpack
+154. Parcel
+155. Vite
+156. ESLint
+157. Prettier
+158. Source Maps
+159. Minification and Optimization
+160. Polyfills and Shims
+
+TESTING:
+161. Unit Testing
+162. Integration Testing
+163. Testing Frameworks (Jest, Mocha, Chai)
+164. Test-Driven Development (TDD)
+
+JAVASCRIPT IN BROWSER:
+165. Browser Compatibility
+166. DOMContentLoaded vs load
+167. Performance Optimization
+168. Accessibility (a11y) Practices
+169. SEO for JavaScript Sites
+
+JAVASCRIPT IN FRONTEND FRAMEWORKS:
+170. React.js (JSX, Hooks, Components)
+171. Vue.js Basics
+172. Angular Basics
+173. State Management (Redux, Context API, Vuex)
+174. Component Lifecycle
+175. Routing (React Router, Vue Router)
+
+BACKEND WITH JAVASCRIPT:
+176. Introduction to Node.js
+177. Node.js Modules
+178. File System (fs)
+179. Events and EventEmitter
+180. Streams and Buffers
+181. npm and package.json
+182. Express.js
+183. Routing in Express
+184. Middleware
+185. RESTful APIs
+186. Connecting to Databases (MongoDB, MySQL)
+187. Authentication (JWT, OAuth)
+188. Environment Variables (.env)
+
+PROJECTS (PRACTICAL APPLICATION):
+189. Calculator
+190. To-Do List
+191. Weather App
+192. Chat App
+193. Notes App
+194. Quiz App
+195. API Fetch Projects
+196. Portfolio Website
+197. Blog App
+198. E-commerce Frontend
+199. Admin Dashboard
+200. Full Stack Project with Authentication
+

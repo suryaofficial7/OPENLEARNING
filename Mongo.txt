@@ -1,0 +1,227 @@
+📘 MongoDB Basics
+1. Introduction to MongoDB
+What is MongoDB?
+
+Features of MongoDB
+
+Differences between SQL and NoSQL
+
+Document-based database
+
+BSON vs JSON
+
+2. MongoDB Installation & Setup
+Installing MongoDB
+
+MongoDB Compass GUI
+
+MongoDB Shell (mongosh)
+
+Starting and stopping the MongoDB server
+
+3. MongoDB Data Model
+Database
+
+Collection
+
+Document
+
+Field (key-value pair)
+
+ObjectId
+
+4. Basic Commands
+show dbs – List databases
+
+use <dbname> – Switch/create DB
+
+show collections – List collections
+
+db.dropDatabase() – Delete DB
+
+5. Create Operations
+db.collection.insertOne({})
+
+db.collection.insertMany([{}, {}])
+
+6. Read Operations
+db.collection.find() – Fetch all
+
+db.collection.findOne() – Fetch one
+
+Filtering: db.collection.find({ age: 25 })
+
+Comparison Operators: $gt, $lt, $eq, $ne, $in, $nin
+
+Logical Operators: $and, $or, $not, $nor
+
+Projection: { name: 1, age: 1 }
+
+7. Update Operations
+updateOne()
+
+updateMany()
+
+replaceOne()
+
+Operators: $set, $unset, $inc, $push, $pull
+
+8. Delete Operations
+deleteOne()
+
+deleteMany()
+
+📗 Intermediate MongoDB Topics
+9. Indexes
+createIndex()
+
+dropIndex()
+
+Compound Index
+
+Text Index
+
+Index Types: Ascending, Descending, Hashed, Wildcard
+
+10. Sorting & Limiting
+sort({ age: 1 }) – Ascending
+
+limit(n)
+
+skip(n)
+
+11. Aggregation Framework
+$match
+
+$group
+
+$project
+
+$sort
+
+$limit
+
+$skip
+
+$count
+
+$sum, $avg, $min, $max
+
+12. Working with Arrays
+$elemMatch
+
+$all, $size
+
+Array update: $push, $pop, $pull, $addToSet
+
+13. Embedded Documents
+Querying nested fields: { "address.city": "Delhi" }
+
+Updating nested fields: { $set: { "address.zip": 12345 } }
+
+14. MongoDB Query Operators
+Comparison: $eq, $ne, $gt, $lt, $gte, $lte
+
+Logical: $and, $or, $not, $nor
+
+Element: $exists, $type
+
+Evaluation: $regex, $expr
+
+📙 Advanced MongoDB Topics
+15. Aggregation Pipeline Deep Dive
+$lookup – Join collections
+
+$unwind – Flatten arrays
+
+$facet
+
+$bucket
+
+$redact
+
+$merge
+
+16. Text Search
+Create text index
+
+db.collection.find({ $text: { $search: "keyword" } })
+
+17. Geospatial Queries
+GeoJSON format
+
+2dsphere index
+
+$near, $geoWithin, $geoIntersects
+
+18. Schema Design
+Embedding vs Referencing
+
+One-to-One, One-to-Many, Many-to-Many in NoSQL
+
+Data modeling examples
+
+19. MongoDB Transactions
+ACID properties in MongoDB
+
+session.startTransaction()
+
+commitTransaction()
+
+abortTransaction()
+
+20. Data Validation
+Schema validation using validator
+
+Enforcing field types and constraints
+
+21. Security
+Authentication and Authorization
+
+Role-Based Access Control
+
+Enabling user access
+
+IP Whitelisting
+
+22. Performance Tuning
+Index optimization
+
+Query performance analysis using explain()
+
+Profiler
+
+23. Replication
+Replica Set architecture
+
+Primary and Secondary nodes
+
+Failover
+
+Setting up a replica set
+
+24. Sharding
+Horizontal scaling
+
+Config server, Query router, Shard server
+
+Choosing a shard key
+
+25. Backup & Restore
+mongodump and mongorestore
+
+mongoexport and mongoimport
+
+26. MongoDB with Programming Languages
+MongoDB with Node.js (mongoose)
+
+MongoDB with Python (pymongo)
+
+MongoDB with PHP, Java, etc.
+
+27. MongoDB Atlas (Cloud)
+Creating clusters
+
+Connecting from applications
+
+Cloud monitoring & backups

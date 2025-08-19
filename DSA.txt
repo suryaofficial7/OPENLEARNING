@@ -1,0 +1,184 @@
+========================================
+🔰 BASIC PROGRAMMING & FOUNDATION
+========================================
+1. Time Complexity (Big O, Omega, Theta)
+2. Space Complexity
+3. Recursion
+4. Iteration vs Recursion
+5. Memoization & Tabulation (DP Basics)
+6. Bit Manipulation
+7. Mathematical Algorithms (GCD, Prime, LCM, etc.)
+8. Number Theory Basics
+9. Euclidean Algorithm
+10. Modular Arithmetic
+
+========================================
+🧱 BASIC DATA STRUCTURES
+========================================
+11. Arrays
+12. Strings
+13. Linked Lists (Singly, Doubly, Circular)
+14. Stacks
+15. Queues
+16. Circular Queue
+17. Priority Queue
+18. Deque (Double Ended Queue)
+19. Hashing (Hash Table, HashMap)
+20. HashSet, Hash Functions
+21. Set, Multiset
+22. Map, Multimap
+
+========================================
+🌲 LINEAR & NON-LINEAR DS
+========================================
+23. Trees - Basics
+24. Binary Trees
+25. Binary Search Trees (BST)
+26. Balanced Trees (AVL, Red-Black Tree)
+27. N-ary Trees
+28. Tree Traversals (Inorder, Preorder, Postorder, Level Order)
+29. Segment Trees
+30. Fenwick Tree (Binary Indexed Tree)
+31. Trie (Prefix Tree)
+32. Heap (Min Heap, Max Heap)
+33. Disjoint Set Union (Union Find)
+34. Graphs - Basics
+35. Graph Representations (Matrix/List)
+
+========================================
+📊 ALGORITHMS
+========================================
+
+📌 Searching & Sorting:
+36. Linear Search
+37. Binary Search
+38. Ternary Search
+39. Jump Search, Exponential Search
+40. Bubble Sort
+41. Selection Sort
+42. Insertion Sort
+43. Merge Sort
+44. Quick Sort
+45. Heap Sort
+46. Counting Sort
+47. Radix Sort
+48. Bucket Sort
+49. Top K Elements using Heap
+
+📌 String Algorithms:
+50. String Matching (Naive, KMP, Rabin Karp)
+51. Z Algorithm
+52. Suffix Array
+53. Suffix Tree
+54. Longest Common Prefix
+55. Longest Common Subsequence (LCS)
+56. Longest Palindromic Substring
+57. Manacher’s Algorithm
+58. Anagram Checking
+
+📌 Tree Algorithms:
+59. DFS/BFS on Trees
+60. Diameter of Tree
+61. Lowest Common Ancestor (LCA)
+62. Tree to Doubly Linked List
+63. Morris Traversal
+64. Binary Tree to BST
+65. Flatten Binary Tree
+
+📌 Graph Algorithms:
+66. BFS, DFS
+67. Topological Sorting
+68. Shortest Path: Dijkstra’s Algorithm
+69. Bellman-Ford Algorithm
+70. Floyd-Warshall Algorithm
+71. Minimum Spanning Tree (Kruskal, Prim)
+72. Union Find in Graph
+73. Bridges and Articulation Points
+74. Kosaraju’s Algorithm (SCC)
+75. Tarjan's Algorithm
+
+📌 Greedy Algorithms:
+76. Activity Selection Problem
+77. Fractional Knapsack
+78. Huffman Encoding
+79. Job Scheduling
+80. Optimal Merge Pattern
+
+📌 Divide and Conquer:
+81. Merge Sort
+82. Quick Sort
+83. Binary Search
+84. Closest Pair of Points
+
+📌 Backtracking:
+85. N-Queens Problem
+86. Sudoku Solver
+87. Word Search
+88. Permutations & Combinations
+89. Rat in a Maze
+
+📌 Dynamic Programming (DP):
+90. Fibonacci (Memoization/Tabulation)
+91. 0/1 Knapsack
+92. Unbounded Knapsack
+93. Longest Increasing Subsequence
+94. Longest Common Subsequence
+95. Matrix Chain Multiplication
+96. Palindromic Substrings
+97. DP on Trees
+98. DP on Bitmasking
+99. DP with State Compression
+
+📌 Sliding Window:
+100. Maximum Sum Subarray
+101. Minimum Window Substring
+102. Longest Substring Without Repeating Characters
+103. Variable/Fixed Window Problems
+
+📌 Two Pointers:
+104. 2-Sum
+105. 3-Sum
+106. Container With Most Water
+
+📌 Binary Search on Answer:
+107. Aggressive Cows
+108. Painters Partition
+109. Allocate Minimum Pages
+
+📌 Bit Manipulation:
+110. XOR operations
+111. Counting bits
+112. Subsets using bits
+113. Bitmask DP
+
+========================================
+🎯 ADVANCED TOPICS
+========================================
+114. Mo’s Algorithm
+115. Centroid Decomposition
+116. Heavy-Light Decomposition (HLD)
+117. Persistent Segment Tree
+118. Convex Hull Algorithm
+119. Sqrt Decomposition
+120. Sparse Table
+121. Suffix Automaton
+122. K-D Trees
+
+========================================
+🔒 INTERVIEW-FOCUSED TOPICS
+========================================
+123. Coding Patterns (Sliding Window, BFS/DFS, Backtracking)
+124. System Design for DSA engineers
+125. Problem Solving Strategy
+126. Time-Space Tradeoffs
+127. Edge Case Handling
+128. Dry Run & Debugging Skills
+
+========================================
+📌 BONUS
+========================================
+129. Practice Platforms: LeetCode, GFG, HackerRank, Codeforces
+130. Competitive Programming Tricks
+131. Template Building
+132. Mock Interview Preparation
+133. Real-World DSA Applications

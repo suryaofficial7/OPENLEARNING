@@ -1,0 +1,167 @@
+TYPESCRIPT FULL TOPICS LIST (BASIC TO ADVANCED)
+
+==================
+🔰 BASICS OF TYPESCRIPT
+==================
+1. What is TypeScript?
+2. Installing TypeScript (npm install -g typescript)
+3. tsconfig.json configuration file
+4. Compiling TypeScript (tsc)
+5. Running with ts-node
+6. Type Annotations and Inference
+7. Basic Types: string, number, boolean
+8. Type Aliases (type keyword)
+9. Union Types
+10. Literal Types
+11. Enums
+12. any, unknown, never types
+13. void and null types
+
+=======================
+🧮 VARIABLES & FUNCTIONS
+=======================
+14. let, const with types
+15. Function parameters & return types
+16. Optional parameters
+17. Default parameters
+18. Rest parameters
+19. Function overloading
+20. Arrow functions with types
+
+=================
+🧱 OBJECTS & ARRAYS
+=================
+21. Object type annotations
+22. Type aliases for objects
+23. Readonly properties
+24. Arrays with types
+25. Tuples
+26. Destructuring with types
+27. Index signatures
+28. Nested object types
+
+====================
+🏛️ INTERFACES & TYPES
+====================
+29. Interface basics
+30. Interface vs Type
+31. Optional & readonly fields
+32. Interface inheritance
+33. Extending multiple interfaces
+34. Type intersections (&)
+35. Type narrowing
+36. Discriminated unions
+
+===================
+🧰 ADVANCED TYPES
+===================
+37. keyof operator
+38. typeof operator (type queries)
+39. indexed access types
+40. Conditional types
+41. Mapped types
+42. Template literal types
+43. Infer keyword
+44. Utility types (Partial, Required, Pick, Omit, Record, etc.)
+
+====================
+🏗️ CLASSES & OOP
+====================
+45. Classes in TypeScript
+46. Public, Private, Protected modifiers
+47. readonly modifier
+48. Constructors and methods
+49. Inheritance and extends
+50. Abstract classes
+51. Interfaces with classes
+52. Static properties and methods
+53. Getters and setters
+
+=======================
+🌐 MODULES & NAMESPACES
+=======================
+54. Exporting and importing modules
+55. Default vs Named exports
+56. Using `import type`
+57. Namespaces (legacy but useful)
+
+====================
+🧪 ERROR HANDLING
+====================
+58. try/catch blocks
+59. Custom error classes
+60. type guards (typeof, instanceof)
+61. Assertion functions
+62. Non-null assertions
+
+=======================
+⚙️ GENERICS (VERY IMPORTANT)
+=======================
+63. What are Generics?
+64. Generic functions
+65. Generic interfaces
+66. Generic classes
+67. Constraints in generics (extends)
+68. Default generic types
+69. keyof with generics
+
+=======================
+📦 WORKING WITH LIBRARIES
+=======================
+70. Using JavaScript libraries in TS
+71. Installing @types from DefinitelyTyped
+72. Writing your own type declarations
+73. Declaration merging
+
+=====================
+🧱 DECORATORS & METADATA
+=====================
+74. What are decorators?
+75. Class decorators
+76. Method decorators
+77. Property decorators
+78. Parameter decorators
+79. Metadata reflection (reflect-metadata)
+80. Decorators with NestJS or Angular
+
+===================
+🔧 TOOLING & CONFIGURATION
+===================
+81. tsconfig.json options explained
+82. TypeScript paths and module resolution
+83. Incremental builds
+84. Strict mode and its flags
+85. Linting with ESLint
+86. Formatting with Prettier
+
+====================
+📂 TYPESCRIPT + FRAMEWORKS
+====================
+87. Using TS with Node.js
+88. Using TS with Express
+89. TS with React (Props, State, Hooks types)
+90. TS with Vue
+91. TS with Angular
+92. TS with Next.js
+93. TS with Svelte
+
+==========================
+🚀 ADVANCED REAL-WORLD TOPICS
+==========================
+94. Type-safe APIs with TS
+95. Type-safe forms and validation
+96. Building reusable components in TS
+97. Type-safe Redux or Zustand stores
+98. Event Emitter with TS
+99. Monorepo with TS (Nx, TurboRepo)
+100. TS + Prisma + GraphQL
+101. Build tools: Webpack, Vite, Parcel with TS
+
+=====================
+🔚 BONUS
+=====================
+102. Migrating JS to TS
+103. Advanced type patterns
+104. Writing a custom ESLint rule for TS
+105. Writing reusable TS utilities
+

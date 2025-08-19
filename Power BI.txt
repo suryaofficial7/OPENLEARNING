@@ -1,0 +1,128 @@
+# 🟢 BASICS OF POWER BI
+- Introduction to Power BI (What, Why, Use cases)
+- Power BI ecosystem (Desktop, Service, Mobile, Gateway)
+- Installing Power BI Desktop
+- Power BI interface (Ribbon, Views, Fields, Visualizations pane)
+- Basic workflow in Power BI (Connect → Transform → Visualize → Share)
+
+# 🟡 DATA SOURCES & CONNECTIONS
+- Importing data from Excel, CSV, Text
+- Connecting to databases (SQL Server, MySQL, Oracle, PostgreSQL)
+- Connecting to online sources (Web, SharePoint, OneDrive, Azure)
+- DirectQuery vs Import vs Live Connection
+- Connecting multiple sources together
+
+# 🟠 POWER QUERY (DATA PREPARATION)
+- Introduction to Power Query Editor
+- Data transformation basics (clean, filter, sort)
+- Removing duplicates, blanks
+- Splitting & merging columns
+- Changing data types
+- Replace values
+- Group by & aggregation
+- Merging queries (Joins: inner, left, right, full)
+- Appending queries
+- Custom columns
+- Advanced transformations (pivot/unpivot, conditional columns)
+- Parameters in Power Query
+- Understanding M language basics
+
+# 🔵 DATA MODELING (BACKBONE OF POWER BI)
+- Introduction to Data Models
+- Relationships (one-to-many, many-to-many)
+- Active vs inactive relationships
+- Star schema vs Snowflake schema
+- Normalization & Denormalization concepts
+- Cardinality in relationships
+- Role-playing dimensions (Date table, etc.)
+- Best practices in data modeling
+
+# 🔴 DAX (DATA ANALYSIS EXPRESSIONS)
+- Introduction to DAX
+- Calculated columns vs Measures
+- Row context vs Filter context
+- Basic functions:
+  - SUM, AVERAGE, COUNTROWS, DISTINCTCOUNT
+  - MIN, MAX
+- Logical functions:
+  - IF, SWITCH, AND, OR
+- Text functions:
+  - CONCATENATE, LEFT, RIGHT, MID
+- Time Intelligence functions:
+  - DATEADD, DATESYTD, TOTALYTD, SAMEPERIODLASTYEAR
+- Filter functions:
+  - FILTER, ALL, CALCULATE
+- Iterator functions:
+  - SUMX, AVERAGEX, MAXX, MINX
+- Advanced DAX concepts:
+  - Context transition
+  - Virtual tables
+  - Variables in DAX
+  - Ranking functions (RANKX)
+  - Advanced time series analysis
+
+# 🟣 DATA VISUALIZATION
+- Introduction to visuals in Power BI
+- Tables & Matrix visuals
+- Charts (Bar, Column, Line, Area, Pie, Donut, Scatter, Map)
+- KPI & Card visuals
+- Funnel & Waterfall charts
+- TreeMap & Gauge charts
+- Slicers (date, numeric, categorical)
+- Tooltips (default & report page tooltips)
+- Bookmarks & Buttons (for interactivity)
+- Drill-through & drill-down reports
+- Custom visuals (importing from marketplace)
+- Formatting & themes
+- Conditional formatting (color scales, icons, field values)
+
+# 🟤 POWER BI SERVICE (CLOUD & SHARING)
+- Publishing reports from Desktop to Service
+- Workspaces (My Workspace vs Shared Workspaces)
+- Dashboards vs Reports
+- Pinning visuals to dashboards
+- Sharing reports & dashboards
+- Apps in Power BI
+- Scheduled refresh
+- Data Gateway (Personal vs Enterprise)
+
+# ⚫ ADVANCED POWER BI
+- Row-Level Security (RLS)
+- Dynamic RLS using DAX
+- What-If parameters
+- Performance optimization (model size, DAX optimization)
+- Aggregations
+- Paginated reports (with Report Builder)
+- Deployment pipelines
+- Power BI Embedded (integration with apps)
+- Power BI REST API (automation)
+- Q&A visual (Natural Language Queries)
+- AI visuals (Key Influencers, Decomposition Tree, Smart Narratives)
+
+# 🟡 POWER BI WITH OTHER TOOLS
+- Power BI with Excel (Analyze in Excel, Publish to Power BI)
+- Power BI with SQL
+- Power BI with Azure Synapse / Data Lake
+- Power BI with Python (scripting, visuals)
+- Power BI with R
+- Power BI with APIs (JSON, REST connectors)
+
+# 🟠 PROFESSIONAL / INDUSTRY LEVEL
+- Designing enterprise BI solutions
+- Dataflows in Power BI
+- Composite models
+- Incremental refresh
+- Building optimized data models for millions of rows
+- Governance & security best practices
+- Collaboration & version control
+- Power BI + Power Automate (automation workflows)
+- Power BI + Power Apps (custom app integration)
+- Embedding Power BI in SaaS/Enterprise applications
+
+# 🏆 MASTERING POWER BI (CAREER-LEVEL)
+- End-to-End BI Project Lifecycle
+- Creating interactive business dashboards (Finance, Sales, HR, Operations, Marketing)
+- Best practices for storytelling with data
+- Documentation & maintainability
+- Building BI solutions for real clients
+- Preparing for DA-100 / PL-300 (Microsoft Certified Data Analyst Associate)

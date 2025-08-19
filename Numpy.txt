@@ -1,0 +1,188 @@
+# ================================================================
+# 1. IMPORTING NUMPY
+# ================================================================
+import numpy as np   # Standard alias
+
+# ================================================================
+# 2. NUMPY ARRAYS (CREATION)
+# ================================================================
+arr = np.array([1, 2, 3, 4])       # 1D array
+arr2 = np.array([[1,2,3],[4,5,6]]) # 2D array
+arr3 = np.array([[[1],[2]], [[3],[4]]]) # 3D array
+
+# ================================================================
+# 3. ARRAY PROPERTIES
+# ================================================================
+print(arr.ndim)   # Number of dimensions
+print(arr.shape)  # Shape (rows, cols)
+print(arr.size)   # Total number of elements
+print(arr.dtype)  # Data type
+print(arr.itemsize) # Size of each element in bytes
+
+# ================================================================
+# 4. ARRAY CREATION FUNCTIONS
+# ================================================================
+np.zeros((2,3))   # 2x3 matrix of zeros
+np.ones((3,2))    # 3x2 matrix of ones
+np.full((2,2), 7) # Fill with 7
+np.eye(3)         # Identity matrix 3x3
+np.arange(0,10,2) # Range [0,2,4,6,8]
+np.linspace(0,1,5)# 5 evenly spaced points between 0 and 1
+np.random.rand(2,3) # Random floats in [0,1)
+np.random.randint(1,10,(2,2)) # Random ints in 2x2
+np.empty((3,3))   # Uninitialized (garbage values)
+
+# ================================================================
+# 5. INDEXING & SLICING
+# ================================================================
+a = np.array([10,20,30,40,50])
+print(a[0])       # First element
+print(a[-1])      # Last element
+print(a[1:4])     # Slice [20,30,40]
+print(a[::2])     # Step slice [10,30,50]
+
+b = np.array([[1,2,3],[4,5,6],[7,8,9]])
+print(b[1,2])     # Element at row=1, col=2 (6)
+print(b[:,1])     # All rows, col=1 -> [2,5,8]
+print(b[0:2,0:2]) # Top-left 2x2 matrix
+
+# ================================================================
+# 6. BOOLEAN MASKING & FILTERING
+# ================================================================
+x = np.array([1,2,3,4,5])
+mask = x > 2       # [False,False,True,True,True]
+print(x[mask])     # [3,4,5]
+
+# ================================================================
+# 7. DATA TYPES (CASTING)
+# ================================================================
+f = np.array([1.2, 3.4, 5.6])
+i = f.astype(int)   # Convert to int -> [1,3,5]
+
+# ================================================================
+# 8. ARRAY OPERATIONS (ELEMENT-WISE)
+# ================================================================
+a = np.array([1,2,3])
+b = np.array([4,5,6])
+
+print(a + b)   # [5,7,9]
+print(a - b)   # [-3,-3,-3]
+print(a * b)   # [4,10,18]
+print(a / b)   # [0.25,0.4,0.5]
+print(a ** 2)  # [1,4,9]
+
+# ================================================================
+# 9. BROADCASTING
+# ================================================================
+m = np.array([[1,2,3],[4,5,6]])
+v = np.array([1,2,3])
+print(m + v)   # Adds row-wise (broadcast)
+
+# ================================================================
+# 10. AGGREGATE FUNCTIONS
+# ================================================================
+x = np.array([1,2,3,4,5])
+print(x.sum())     # 15
+print(x.mean())    # 3.0
+print(x.std())     # Standard deviation
+print(x.min())     # 1
+print(x.max())     # 5
+print(x.argmin())  # Index of min -> 0
+print(x.argmax())  # Index of max -> 4
+
+# ================================================================
+# 11. AXIS OPERATIONS
+# ================================================================
+y = np.array([[1,2,3],[4,5,6]])
+print(y.sum(axis=0)) # Column-wise sum -> [5,7,9]
+print(y.sum(axis=1)) # Row-wise sum -> [6,15]
+
+# ================================================================
+# 12. RESHAPING
+# ================================================================
+z = np.arange(1,9)      # [1..8]
+print(z.reshape(2,4))   # 2x4 matrix
+print(z.reshape(-1,2))  # Auto row count
+
+# ================================================================
+# 13. FLATTEN & RAVEL
+# ================================================================
+mat = np.array([[1,2],[3,4]])
+print(mat.flatten()) # Copy 1D [1,2,3,4]
+print(mat.ravel())   # View 1D [1,2,3,4]
+
+# ================================================================
+# 14. STACKING ARRAYS
+# ================================================================
+a = np.array([1,2,3])
+b = np.array([4,5,6])
+print(np.stack((a,b)))     # Stack rows
+print(np.hstack((a,b)))    # Horizontal stack
+print(np.vstack((a,b)))    # Vertical stack
+print(np.column_stack((a,b))) # Column-wise
+
+# ================================================================
+# 15. SPLITTING ARRAYS
+# ================================================================
+arr = np.arange(1,10)
+print(np.split(arr,3)) # Split into 3 equal parts
+print(np.array_split(arr,4)) # Unequal split
+
+# ================================================================
+# 16. MATRIX OPERATIONS
+# ================================================================
+A = np.array([[1,2],[3,4]])
+B = np.array([[5,6],[7,8]])
+
+print(A @ B)       # Matrix multiplication
+print(np.dot(A,B)) # Same as @
+print(np.transpose(A)) # Transpose
+print(np.linalg.inv(A)) # Inverse
+print(np.linalg.det(A)) # Determinant
+print(np.linalg.eig(A)) # Eigenvalues, Eigenvectors
+
+# ================================================================
+# 17. LINEAR ALGEBRA (SOLVING)
+# ================================================================
+# Solve Ax = b
+A = np.array([[3,1],[1,2]])
+b = np.array([9,8])
+x = np.linalg.solve(A,b)
+print(x)   # Solution [2,3]
+
+# ================================================================
+# 18. RANDOM MODULE
+# ================================================================
+np.random.seed(42)     # Reproducibility
+print(np.random.rand(3))   # 3 random floats
+print(np.random.randn(3))  # Normal distribution
+print(np.random.randint(1,10,5)) # 5 random ints
+print(np.random.choice([1,2,3,4], 2)) # Random choice
+
+# ================================================================
+# 19. SORTING
+# ================================================================
+arr = np.array([3,1,2])
+print(np.sort(arr))    # Sorted array
+print(np.argsort(arr)) # Indices of sorted array
+
+# ================================================================
+# 20. UNIQUE & SET OPERATIONS
+# ================================================================
+vals = np.array([1,2,2,3,3,3])
+print(np.unique(vals))       # [1,2,3]
+print(np.intersect1d([1,2,3],[2,3,4])) # [2,3]
+print(np.union1d([1,2],[2,3]))         # [1,2,3]
+print(np.setdiff1d([1,2,3],[2,3]))     # [1]
+
+# ================================================================
+# 21. COPYING ARRAYS
+# ================================================================
+orig = np.array([1,2,3])
+shallow = orig.view()   # Shares data
+deep = orig.copy()      # Full copy
+
+# ================================================================
+# 22. MEMORY & PERFORMANCE
+# ================================================================
+print(arr.nbytes)   # Memory in bytes

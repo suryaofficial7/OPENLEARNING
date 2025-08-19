@@ -1,0 +1,258 @@
+📘 BASIC SQL TOPICS
+1. Introduction to SQL
+What is SQL?
+
+RDBMS vs DBMS
+
+SQL vs NoSQL
+
+Popular SQL Databases (MySQL, PostgreSQL, SQLite, SQL Server, Oracle)
+
+2. SQL Syntax & Structure
+SQL Statements (Case Insensitive)
+
+Clauses, Expressions, Predicates
+
+Query Execution Order
+
+3. Data Types
+Numeric (INT, FLOAT, DOUBLE, DECIMAL)
+
+String (CHAR, VARCHAR, TEXT)
+
+Date & Time (DATE, TIME, DATETIME, TIMESTAMP)
+
+Boolean (TRUE/FALSE)
+
+4. Database Operations
+CREATE DATABASE
+
+DROP DATABASE
+
+USE (Select a database)
+
+5. Tables
+CREATE TABLE
+
+DROP TABLE
+
+ALTER TABLE (ADD, MODIFY, DROP COLUMN)
+
+RENAME TABLE
+
+6. Constraints
+NOT NULL
+
+UNIQUE
+
+PRIMARY KEY
+
+FOREIGN KEY
+
+CHECK
+
+DEFAULT
+
+7. Basic Data Manipulation
+INSERT INTO
+
+SELECT
+
+UPDATE
+
+DELETE
+
+8. SELECT Queries
+SELECT *
+
+SELECT column1, column2
+
+DISTINCT
+
+WHERE clause
+
+Logical Operators (AND, OR, NOT)
+
+Comparison Operators (=, !=, >, <, BETWEEN, IN, LIKE)
+
+9. ORDERING & LIMITING
+ORDER BY
+
+ASC / DESC
+
+LIMIT / OFFSET
+
+📗 INTERMEDIATE SQL TOPICS
+10. Joins
+INNER JOIN
+
+LEFT JOIN / LEFT OUTER JOIN
+
+RIGHT JOIN / RIGHT OUTER JOIN
+
+FULL OUTER JOIN
+
+SELF JOIN
+
+CROSS JOIN
+
+NATURAL JOIN
+
+11. Aggregate Functions
+COUNT()
+
+SUM()
+
+AVG()
+
+MIN()
+
+MAX()
+
+12. GROUPING & FILTERING
+GROUP BY
+
+HAVING
+
+GROUP BY with ORDER BY
+
+13. Subqueries
+Subquery in SELECT
+
+Subquery in FROM
+
+Subquery in WHERE
+
+Correlated Subquery
+
+14. UNION & INTERSECT
+UNION
+
+UNION ALL
+
+INTERSECT (some DBs)
+
+EXCEPT / MINUS (some DBs)
+
+15. String Functions
+CONCAT()
+
+LENGTH()
+
+LOWER(), UPPER()
+
+SUBSTRING()
+
+TRIM(), REPLACE(), INSTR()
+
+16. Date & Time Functions
+NOW(), CURDATE(), CURTIME()
+
+DATEDIFF(), DATE_ADD(), DATE_SUB()
+
+YEAR(), MONTH(), DAY(), WEEKDAY()
+
+17. Aliases
+Column Aliases (AS)
+
+Table Aliases
+
+📙 ADVANCED SQL TOPICS
+18. Views
+CREATE VIEW
+
+ALTER VIEW
+
+DROP VIEW
+
+19. Indexes
+CREATE INDEX
+
+UNIQUE INDEX
+
+DROP INDEX
+
+20. Stored Procedures
+CREATE PROCEDURE
+
+CALL PROCEDURE
+
+IN, OUT, INOUT Parameters
+
+21. Functions
+CREATE FUNCTION
+
+RETURNS
+
+BEGIN, END
+
+Return custom values
+
+22. Triggers
+CREATE TRIGGER
+
+BEFORE vs AFTER
+
+INSERT, UPDATE, DELETE
+
+OLD and NEW values
+
+23. Transactions
+START TRANSACTION
+
+COMMIT
+
+ROLLBACK
+
+SAVEPOINT, RELEASE SAVEPOINT
+
+24. Privileges & Users
+CREATE USER
+
+GRANT
+
+REVOKE
+
+DROP USER
+
+User Roles & Permissions
+
+25. Advanced Joins
+Join with subqueries
+
+Join with aggregate functions
+
+Joining multiple tables
+
+26. Window Functions
+ROW_NUMBER()
+
+RANK(), DENSE_RANK()
+
+NTILE()
+
+LEAD() and LAG()
+
+OVER (PARTITION BY … ORDER BY …)
+
+27. Common Table Expressions (CTEs)
+WITH clause
+
+Recursive CTEs
+
+28. Normalization
+1NF, 2NF, 3NF, BCNF
+
+Decomposition and Dependency
+
+29. Denormalization
+Pros and cons
+
+When and why
+
+30. Performance Tuning
+Query Optimization
+
+Execution Plans
+
+Index Optimization

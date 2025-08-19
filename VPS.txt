@@ -1,0 +1,134 @@
+VPS COMMANDS LIST (BASIC TO ADVANCED)
+
+==================
+🔰 BASIC VPS SETUP
+==================
+1. ssh username@your-vps-ip              → Connect to your VPS via SSH
+2. passwd                                → Change user password
+3. hostname                              → Show VPS hostname
+4. uname -a                              → Show system information
+5. top / htop                            → Show real-time system usage
+6. whoami                                → Show current logged-in user
+7. logout / exit                         → Disconnect from SSH
+
+=====================
+📁 FILE SYSTEM & DISK
+=====================
+8. df -h                                 → Show disk space usage
+9. du -sh *                              → Show directory sizes
+10. ls -la                               → List all files in detail
+11. cd /path/to/folder                   → Change directory
+12. mkdir foldername                     → Create directory
+13. rm file.txt                          → Delete file
+14. rm -rf foldername                    → Delete folder recursively
+15. cp file1.txt file2.txt               → Copy file
+16. mv old.txt new.txt                   → Rename or move file
+17. nano filename                        → Edit file in terminal
+18. tail -f /var/log/syslog              → View live logs
+
+====================
+🛠️ SYSTEM MANAGEMENT
+====================
+19. sudo apt update                      → Update package index (Debian/Ubuntu)
+20. sudo apt upgrade                     → Upgrade all packages
+21. sudo yum update                      → Update packages (CentOS)
+22. sudo reboot                          → Reboot the VPS
+23. sudo shutdown now                   → Shutdown immediately
+24. uptime                               → Show system uptime
+25. free -m                              → Check memory usage
+26. kill PID                             → Kill process by PID
+27. ps aux | grep appname                → Find running processes
+
+=======================
+🔐 USER & PERMISSION CMDs
+=======================
+28. adduser newuser                      → Create new user
+29. deluser username                     → Delete user
+30. usermod -aG sudo username            → Add user to sudo group
+31. chmod 755 file.sh                    → Set executable permission
+32. chown user:user file.txt             → Change file ownership
+
+=======================
+📦 INSTALLING PACKAGES
+=======================
+33. sudo apt install nginx               → Install Nginx (Ubuntu/Debian)
+34. sudo yum install httpd               → Install Apache (CentOS)
+35. sudo apt install mysql-server        → Install MySQL
+36. sudo apt install php                 → Install PHP
+37. sudo apt install git                 → Install Git
+
+===================
+🌐 NETWORK COMMANDS
+===================
+38. ip a                                 → Show IP addresses
+39. ping google.com                      → Test connectivity
+40. curl ifconfig.me                     → Get public IP
+41. netstat -tuln                        → Show open ports
+42. ss -tulwn                            → Better alternative to netstat
+43. ufw allow 22                         → Allow SSH in firewall
+44. ufw enable                           → Enable UFW firewall
+45. ufw status                           → Check firewall status
+
+=====================
+🧰 NGINX / APACHE TOOLS
+=====================
+46. systemctl start nginx                → Start Nginx
+47. systemctl restart apache2            → Restart Apache
+48. systemctl enable nginx               → Enable Nginx on boot
+49. nginx -t                             → Test Nginx config
+50. apachectl configtest                 → Test Apache config
+51. sudo certbot --nginx                 → Setup SSL with Let's Encrypt
+
+=======================
+🐘 MYSQL / POSTGRES COMMANDS
+=======================
+52. mysql -u root -p                     → Access MySQL CLI
+53. psql -U postgres                     → Access PostgreSQL CLI
+54. SHOW DATABASES;                      → List databases
+55. CREATE DATABASE mydb;               → Create database
+56. GRANT ALL ON mydb.* TO 'user'@'%';   → Grant MySQL permissions
+
+====================
+📂 GIT & DEPLOYMENT
+====================
+57. git clone https://repo.git           → Clone repo
+58. git pull origin main                 → Pull latest code
+59. pm2 start app.js                     → Run Node.js app
+60. systemctl restart apache2            → Restart web server
+
+======================
+📦 PACKAGE/APP HELP
+======================
+61. systemctl status servicename         → Check service status
+62. journalctl -xe                       → View error logs
+63. whereis php                          → Find package location
+64. which nginx                          → Path of executable
+
+=====================
+🔁 DOCKER & CONTAINERS
+=====================
+65. docker ps                            → Show running containers
+66. docker-compose up -d                 → Run containers in background
+67. docker exec -it container bash       → Enter container
+68. docker logs containername            → Show logs
+
+=======================
+🔒 SECURITY PRACTICES
+=======================
+69. sudo ufw default deny incoming       → Block all incoming by default
+70. sudo ufw allow 80,443/tcp            → Allow HTTP/HTTPS
+71. sudo fail2ban-client status          → View fail2ban status
+72. sudo add-apt-repository ppa:...      → Add repo (Ubuntu)
+73. apt autoremove                       → Remove unused packages
+
+===================
+📌 BONUS COMMANDS
+===================
+74. screen                               → Persistent terminal session
+75. tmux                                 → Terminal multiplexer
+76. history                              → Show command history
+77. crontab -e                           → Edit cron jobs
+78. rsync -avz file user@server:/path/   → Remote sync
+79. scp file user@ip:/path               → Secure copy via SSH
+80. hostnamectl                          → Set or view hostname
+

@@ -1,0 +1,89 @@
+# 🟢 BASIC EXCEL (FOUNDATION)
+- Introduction to Excel interface (Workbook, Worksheet, Ribbons, Tabs, Cells)
+- Basic navigation (rows, columns, cells, ranges)
+- Data entry (numbers, text, dates, times)
+- Saving, opening, closing workbooks
+- Formatting cells (font, color, alignment, borders)
+- Number formatting (currency, percentage, decimals)
+- Row height & column width adjustment
+- Copy, cut, paste, fill handle
+- Undo, redo, find & replace
+- Basic print settings (page setup, orientation, scaling)
+- Introduction to basic formulas (=, +, -, *, /)
+
+# 🟡 ESSENTIAL FORMULAS & FUNCTIONS
+- SUM, AVERAGE, COUNT, COUNTA
+- MIN, MAX
+- TODAY, NOW
+- ROUND, ROUNDUP, ROUNDDOWN
+- CONCATENATE / TEXTJOIN
+- LEFT, RIGHT, MID
+- UPPER, LOWER, PROPER
+- LEN, TRIM, REPLACE, SUBSTITUTE
+- SEARCH, FIND
+- ABS, SQRT, POWER
+
+# 🟠 INTERMEDIATE EXCEL
+- Cell referencing (Relative, Absolute, Mixed)
+- Named ranges
+- IF, Nested IF
+- Logical functions (AND, OR, NOT, XOR)
+- Lookup functions (VLOOKUP, HLOOKUP, XLOOKUP, INDEX, MATCH)
+- Error handling (IFERROR, ISERROR, ISNA)
+- Conditional formatting (rules, color scales, icons)
+- Data sorting (single, multiple levels)
+- Data filtering (auto filter, advanced filter)
+- Data validation (drop-down lists, restrictions, error messages)
+- Freeze panes, split window
+- Protecting cells & sheets
+- Working with multiple sheets (links, references, consolidation)
+- Charts (Column, Bar, Line, Pie, Area, Combo)
+- Sparklines
+
+# 🔵 ADVANCED EXCEL
+- Advanced formulas with INDEX-MATCH
+- Array formulas (legacy + dynamic arrays)
+- UNIQUE, FILTER, SORT functions
+- SEQUENCE, RAND, RANDBETWEEN
+- INDIRECT, OFFSET
+- TEXT functions with formatting (TEXT, VALUE, DOLLAR)
+- LOOKUP with multiple criteria
+- Advanced conditional formatting (using formulas)
+- Named ranges with dynamic references
+- What-If analysis (Goal Seek, Data Tables, Scenario Manager)
+- Pivot Tables (creation, grouping, calculated fields)
+- Pivot Charts
+- Slicers & Timelines
+- Subtotals & Grouping data
+- Consolidating data from multiple sheets
+- Linking Excel with external data (CSV, Text, Database)
+
+# 🔴 PROFESSIONAL / EXPERT LEVEL
+- Power Query (Get & Transform Data)
+- Power Pivot (Data Model, Relationships, DAX basics)
+- Advanced charting (histograms, waterfall, gauges, interactive charts)
+- Dashboard creation (dynamic visuals, interactivity with slicers)
+- VBA Macros (Recording, writing, debugging simple scripts)
+- User-defined functions (UDFs in VBA)
+- Automating reports with VBA
+- Advanced data validation with formulas
+- Dynamic named ranges with OFFSET / INDEX
+- Solver add-in (optimization problems)
+- Forecasting tools (TREND, FORECAST, exponential smoothing)
+- Data Cleaning techniques (removing duplicates, splitting text to columns)
+- Importing & exporting data (SQL, Access, Web queries, APIs)
+- Collaboration tools (Track changes, Comments, Shared workbooks)
+- Excel integration with Word/PowerPoint/Outlook
+- Security (Password protection, Digital signatures)
+
+# ⚫ MASTERING EXCEL FOR PROFESSIONAL USE
+- Financial modeling in Excel
+- Budgeting & Forecasting templates
+- HR & Payroll dashboards
+- Inventory & Sales management in Excel
+- Data analytics with Excel + Power Query + Pivot
+- Advanced Excel for Business Intelligence (with Power BI integration)
+- Advanced VBA automation projects
+- Building custom Excel add-ins
+- Handling large datasets (over 1 million rows, performance optimization)
+- Best practices for Excel (standards, documentation, error-proofing)

@@ -1,0 +1,131 @@
+====================================================
+📚 LLM (Large Language Model) Topics: Basic to Advanced
+====================================================
+
+🧠 INTRODUCTION
+1. What is an LLM?
+2. History of Language Models
+3. NLP vs LLM
+4. Traditional NLP Models vs Transformer-based Models
+5. Use Cases of LLMs (Chatbots, Summarization, Coding, Search, etc.)
+
+🧮 PRE-REQUISITES
+6. Python Basics
+7. NumPy, Pandas, Matplotlib
+8. Linear Algebra (Vectors, Matrices, Dot Products)
+9. Probability and Statistics
+10. Calculus (Derivatives, Gradients)
+11. Machine Learning Basics
+12. Neural Networks & Backpropagation
+
+⚙️ FOUNDATION OF LANGUAGE MODELS
+13. One-hot Encoding
+14. Word Embeddings (Word2Vec, GloVe)
+15. Sequence Modeling (RNNs, LSTMs, GRUs)
+16. Attention Mechanism
+17. Transformers (The "Attention Is All You Need" Paper)
+18. Encoder, Decoder, Encoder-Decoder Architectures
+19. BERT, GPT, T5 Architectures
+
+🔍 INSIDE LLMs
+20. Tokenization (Byte Pair Encoding, SentencePiece)
+21. Positional Encoding
+22. Multi-Head Self-Attention
+23. Feed Forward Networks
+24. Layer Normalization
+25. Masked Language Modeling (MLM)
+26. Causal Language Modeling (CLM)
+27. Pretraining vs Fine-Tuning
+
+🧪 TRAINING LLMs
+28. Datasets (Common Crawl, The Pile, OpenWebText, C4)
+29. Training Objective (Next Token Prediction, Masked Token)
+30. Loss Functions (Cross-Entropy)
+31. Optimizers (Adam, AdamW)
+32. Learning Rate Schedulers
+33. Gradient Clipping
+34. Mixed Precision Training
+35. Training Infrastructure (TPUs, GPUs, Clusters)
+36. Scaling Laws (Chinchilla, etc.)
+
+📈 EVALUATING LLMs
+37. Perplexity
+38. BLEU, ROUGE, METEOR, BERTScore
+39. Human Evaluation
+40. Zero-shot, One-shot, Few-shot Performance
+
+🧠 PROMPT ENGINEERING
+41. What is a Prompt?
+42. Prompt Patterns
+43. Chain-of-Thought (CoT) Reasoning
+44. Prompt Tuning
+45. In-context Learning
+46. Instruction Tuning
+47. RAG (Retrieval-Augmented Generation)
+
+📦 FINE-TUNING & ADAPTATION
+48. Transfer Learning in LLMs
+49. Full Fine-Tuning
+50. LoRA (Low Rank Adaptation)
+51. QLoRA (Quantized LoRA)
+52. PEFT (Parameter Efficient Fine Tuning)
+53. Adapter Layers
+54. Domain Adaptation
+55. Alignment & RLHF (Reinforcement Learning with Human Feedback)
+
+🛠 TOOLS & LIBRARIES
+56. Hugging Face Transformers
+57. LangChain
+58. LlamaIndex
+59. OpenAI API / Claude / Gemini
+60. PEFT / Accelerate
+61. DeepSpeed / FSDP / ZeRO
+62. Transformers vs Diffusers
+
+🔐 SAFETY & ETHICS
+63. Prompt Injection Attacks
+64. Jailbreaks & Red Teaming
+65. Bias & Fairness
+66. Toxicity Filtering
+67. Hallucinations
+68. LLM Guardrails (GuardrailsAI, Rebuff, PromptLayer)
+
+🚀 DEPLOYMENT & OPTIMIZATION
+69. Quantization (INT8, INT4, GGUF)
+70. Pruning
+71. Distillation
+72. Running LLMs on CPU / GPU / TPU
+73. LLM Inference with ONNX, TensorRT, TGI, vLLM
+74. LLM Hosting (Modal, Runpod, Replicate, Hugging Face Spaces)
+75. LLM Serving APIs (FastAPI, BentoML, Triton)
+
+🔌 ADVANCED CONCEPTS
+76. Multimodal LLMs (text+image/video/audio)
+77. Agentic LLMs (AutoGPT, BabyAGI, CrewAI)
+78. Long-context Transformers (RWKV, Mamba, FlashAttention)
+79. MoE (Mixture of Experts)
+80. Function Calling / Tool Use
+81. Memory Mechanisms (Vector DBs, Pinecone, Chroma)
+82. LLM + Graph + RAG
+83. Federated LLMs
+84. Continual Learning
+85. Self-Improving LLMs
+
+📦 BUILD YOUR OWN LLM
+86. Tokenizer Training (sentencepiece, tiktoken)
+87. Dataset Preparation (sharding, streaming)
+88. Architecture Config (GPT2, GPT-J, LLaMA-style)
+89. Model Training from Scratch (nanoGPT, lit-GPT)
+90. Open Source LLMs (Mistral, LLaMA, Gemma, Phi, Falcon)
+91. Evaluation Frameworks (HELM, EleutherEval)
+
+💼 REAL-WORLD APPLICATIONS
+92. Chatbot with Memory (LangChain, RAG)
+93. Code Generation (Codex, CodeLlama)
+94. Content Summarization / QA Bots
+95. Document Parsing & Understanding
+96. LLMs for Business Workflows
+97. Voice-enabled LLMs (Whisper + GPT)
+98. LLM Agents with Tool Use
+99. LLMs with GUI (Gradio, Streamlit)
+100. SaaS using LLMs (ChatGPT-like apps, legal, medical, edu)

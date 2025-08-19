@@ -1,0 +1,173 @@
+LINUX COMMANDS (BASIC TO ADVANCED)
+
+----------------------
+🟢 BASIC LINUX COMMANDS
+----------------------
+
+1. pwd                 - Print working directory
+2. ls                  - List files in directory
+3. cd                  - Change directory
+4. mkdir               - Create new directory
+5. rmdir               - Remove empty directory
+6. touch filename      - Create empty file
+7. cp source dest      - Copy files/directories
+8. mv source dest      - Move or rename files
+9. rm filename         - Delete file
+10. clear              - Clear terminal screen
+11. cat filename       - View file content
+12. more filename      - View file page-by-page
+13. less filename      - Better pager for large files
+14. echo "text"        - Print text to terminal
+15. exit               - Exit terminal session
+
+-----------------------------
+🟡 INTERMEDIATE FILE COMMANDS
+-----------------------------
+
+16. find . -name file   - Search for files
+17. grep "text" file    - Search text in files
+18. head -n 10 file     - View first 10 lines
+19. tail -n 10 file     - View last 10 lines
+20. wc filename         - Count lines, words, characters
+21. sort filename       - Sort file content
+22. uniq                - Remove duplicate lines
+23. diff file1 file2    - Show differences between files
+24. file filename       - Check file type
+25. stat filename       - Show file metadata
+26. cut -d ":" -f1 /etc/passwd - Extract fields
+
+-------------------------
+🔐 PERMISSIONS & OWNERSHIP
+-------------------------
+
+27. chmod 755 file      - Change file permissions
+28. chown user:group file - Change ownership
+29. umask               - Default permission setting
+30. ls -l               - Show detailed permissions
+31. sudo                - Run command as superuser
+32. su - username       - Switch user
+33. whoami              - Show current username
+34. id                  - Show UID, GID
+
+--------------------------
+👥 USER & GROUP MANAGEMENT
+--------------------------
+
+35. useradd username    - Create new user
+36. passwd username     - Set/change user password
+37. userdel username    - Delete user
+38. groupadd groupname  - Create group
+39. usermod -aG group user - Add user to group
+40. groups              - Show groups of user
+
+--------------------------
+📦 PACKAGE MANAGEMENT (APT)
+--------------------------
+
+41. sudo apt update           - Update package list
+42. sudo apt upgrade          - Upgrade installed packages
+43. sudo apt install pkgname - Install package
+44. sudo apt remove pkgname  - Remove package
+45. sudo apt purge pkgname   - Remove package with config
+46. dpkg -l                  - List installed packages
+47. dpkg -i file.deb         - Install .deb file manually
+
+---------------------------
+🌐 NETWORKING COMMANDS
+---------------------------
+
+48. ifconfig (or ip a)        - View network interfaces
+49. ping domain.com           - Ping host
+50. traceroute domain.com     - Trace network route
+51. netstat -tulnp            - Show ports and services
+52. ss -tuln                  - Socket statistics
+53. curl url                  - Make HTTP request
+54. wget url                  - Download from URL
+55. host domain.com           - DNS lookup
+56. nslookup domain.com       - DNS info
+57. ip link set eth0 up/down  - Enable/disable interface
+
+-----------------------------
+📁 DISK & STORAGE MANAGEMENT
+-----------------------------
+
+58. df -h                    - Disk space usage
+59. du -sh folder/           - Folder size
+60. mount /dev/sda1 /mnt     - Mount disk
+61. umount /mnt              - Unmount disk
+62. fdisk -l                 - List disk partitions
+63. lsblk                    - List block devices
+64. parted /dev/sda          - Partitioning tool
+
+------------------------
+🛠 SYSTEM INFORMATION
+------------------------
+
+65. uname -a                - Kernel and OS info
+66. top / htop              - System resource monitor
+67. free -h                 - RAM usage
+68. uptime                  - System running time
+69. ps aux                  - Running processes
+70. who                     - Logged in users
+71. lsb_release -a          - Linux distro info
+72. hostname                - System hostname
+
+----------------------
+📅 DATE & TIME COMMANDS
+----------------------
+
+73. date                    - Show current date and time
+74. cal                     - Calendar
+75. timedatectl             - Time and timezone control
+76. hwclock                 - Hardware clock info
+
+--------------------------
+🧪 ARCHIVE & COMPRESSION
+--------------------------
+
+77. tar -cvf file.tar dir/      - Create tar
+78. tar -xvf file.tar           - Extract tar
+79. gzip file                   - Compress file
+80. gunzip file.gz              - Decompress gzip
+81. zip file.zip file1 file2    - Create zip
+82. unzip file.zip              - Extract zip
+
+------------------------
+📂 PROCESS MANAGEMENT
+------------------------
+
+83. ps aux                     - Show all processes
+84. kill PID                   - Kill process by PID
+85. killall process_name       - Kill by name
+86. bg                         - Resume background job
+87. fg                         - Bring job to foreground
+88. jobs                       - List current jobs
+89. nice / renice              - Priority for processes
+
+---------------------------
+🧪 ADVANCED & SCRIPTING
+---------------------------
+
+90. crontab -e                - Edit cron jobs
+91. at time                   - Schedule one-time task
+92. history                   - Command history
+93. alias ll='ls -la'         - Create alias
+94. bash filename.sh          - Run script
+95. chmod +x file.sh          - Make script executable
+96. source file.sh            - Run script in current shell
+97. export VAR=value          - Set environment variable
+98. echo $VAR                 - Get env variable
+
+----------------------
+🐧 BONUS LINUX COMMANDS
+----------------------
+
+99. man command              - Manual for command
+100. which command           - Location of executable
+101. whereis command         - Location of binaries/docs
+102. sleep 5                 - Wait 5 seconds
+103. xargs                   - Execute command with input
+104. tee                     - Output to file and screen
+105. nohup                   - Run command immune to hangup
+106. screen / tmux           - Terminal multiplexer
+

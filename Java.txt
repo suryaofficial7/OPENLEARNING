@@ -1,0 +1,208 @@
+JAVA FULL COURSE TOPICS (BASIC TO ADVANCED)
+
+BASICS:
+1. Introduction to Java
+2. History and Features of Java
+3. JDK, JRE, and JVM
+4. Java Program Structure
+5. Hello World Program
+6. Setting up Java Environment
+7. Compiling and Running Java Code
+8. Comments in Java
+9. Variables and Data Types
+10. Type Casting
+11. Operators (Arithmetic, Relational, Logical, Bitwise, Assignment, Ternary)
+12. Input and Output (Scanner, BufferedReader)
+13. Control Statements (if, if-else, switch)
+14. Loops (for, while, do-while)
+15. break, continue, return
+16. Java Naming Conventions
+
+OBJECT-ORIENTED PROGRAMMING (OOP):
+17. Class and Object
+18. Constructor and Constructor Overloading
+19. this Keyword
+20. Static Keyword
+21. Inheritance (Single, Multilevel, Hierarchical)
+22. Method Overriding
+23. super Keyword
+24. final Keyword
+25. Polymorphism (Compile-time and Runtime)
+26. Abstraction (Abstract Classes and Methods)
+27. Encapsulation
+28. Interface and Multiple Inheritance
+29. Object Class Methods (toString, equals, hashCode, etc.)
+
+STRING HANDLING:
+30. String Class and Methods
+31. StringBuilder and StringBuffer
+32. String Comparison and Concatenation
+33. String Formatting and immutability
+
+ARRAYS:
+34. One-dimensional Array
+35. Multidimensional Array
+36. Array Operations (Sorting, Searching, Copying)
+
+METHODS:
+37. Method Declaration and Calling
+38. Method Overloading
+39. Recursion
+40. Varargs
+41. Passing Arguments (by value/reference)
+
+ACCESS MODIFIERS & PACKAGES:
+42. Public, Private, Protected, Default
+43. Packages and Import Statement
+44. User-defined Packages
+45. Static Import
+
+EXCEPTION HANDLING:
+46. try, catch, finally
+47. throw and throws
+48. Exception Hierarchy (Checked & Unchecked)
+49. Custom Exceptions
+50. Multiple catch blocks
+51. Nested try blocks
+
+NESTED CLASSES:
+52. Static Nested Class
+53. Non-static Inner Class
+54. Local Inner Class
+55. Anonymous Inner Class
+
+OBJECT CLASS & WRAPPER CLASSES:
+56. Object Class Methods
+57. Wrapper Classes (Integer, Float, Double, etc.)
+58. Autoboxing and Unboxing
+
+ENUMS AND ANNOTATIONS:
+59. Enum Declaration and Usage
+60. Built-in Annotations (@Override, @Deprecated, @SuppressWarnings)
+61. Custom Annotations
+
+COLLECTION FRAMEWORK:
+62. Collection Interface
+63. List Interface (ArrayList, LinkedList, Vector, Stack)
+64. Set Interface (HashSet, LinkedHashSet, TreeSet)
+65. Map Interface (HashMap, LinkedHashMap, TreeMap, Hashtable)
+66. Queue Interface (PriorityQueue, LinkedList)
+67. Iterator and ListIterator
+68. Collections Class Utility Methods
+69. Comparable and Comparator
+
+GENERIC PROGRAMMING:
+70. Introduction to Generics
+71. Generic Class and Method
+72. Bounded Type Parameters
+73. Wildcards (?, ? extends, ? super)
+
+MULTITHREADING:
+74. Thread Class and Runnable Interface
+75. Thread Lifecycle
+76. Thread Priorities
+77. sleep(), join(), yield()
+78. Synchronization
+79. Inter-thread Communication (wait, notify, notifyAll)
+80. Deadlock
+81. Thread Pooling
+82. Executor Framework
+
+FILE HANDLING:
+83. File Class
+84. Reading and Writing Files (FileReader, FileWriter, BufferedReader)
+85. FileInputStream and FileOutputStream
+86. Object Serialization and Deserialization
+
+JAVA I/O (INPUT/OUTPUT):
+87. Byte Streams
+88. Character Streams
+89. Buffered Streams
+90. Data Streams
+91. PrintWriter and Console Class
+92. Scanner Class
+
+JAVA 8 FEATURES:
+93. Lambda Expressions
+94. Functional Interfaces
+95. Stream API
+96. Method References
+97. Optional Class
+98. Default and Static Methods in Interfaces
+99. forEach, filter, map, reduce
+
+JAVA 9–17 FEATURES:
+100. Modules and Modular Programming
+101. JShell (Java Shell)
+102. var Keyword (Java 10)
+103. Text Blocks (Java 13+)
+104. Records (Java 14+)
+105. Pattern Matching for instanceof (Java 16)
+106. Sealed Classes (Java 17)
+
+JDBC (JAVA DATABASE CONNECTIVITY):
+107. JDBC Architecture
+108. Loading Drivers
+109. Connection, Statement, ResultSet
+110. PreparedStatement and CallableStatement
+111. Transactions in JDBC
+112. Batch Processing
+
+NETWORKING:
+113. InetAddress Class
+114. URL and URLConnection
+115. Socket and ServerSocket
+116. DatagramSocket and DatagramPacket (UDP)
+
+APP DEVELOPMENT (GUI):
+117. AWT Basics and Components
+118. Event Handling in AWT
+119. Swing Basics and Components
+120. Layout Managers
+121. Dialogs and Frames
+
+DESIGN PATTERNS:
+122. Singleton Pattern
+123. Factory Pattern
+124. Observer Pattern
+125. MVC Pattern
+
+JUNIT TESTING:
+126. Introduction to JUnit
+127. Test Cases and Assertions
+128. Annotations in JUnit (@Test, @Before, @After, etc.)
+129. Test Suites
+
+SECURITY:
+130. Basics of Java Security
+131. Encryption and Decryption (AES, RSA)
+132. Message Digest (SHA-256)
+133. Java KeyStore
+
+MAVEN & BUILD TOOLS:
+134. Introduction to Maven
+135. POM.xml and Dependencies
+136. Build Lifecycle
+137. Introduction to Gradle
+
+SPRING FRAMEWORK (OVERVIEW):
+138. Introduction to Spring
+139. Dependency Injection (DI)
+140. Spring Core Annotations
+141. Spring Boot Basics
+142. REST API with Spring Boot
+143. CRUD Operations with Spring Boot
+
+PROJECT IDEAS (PRACTICALS):
+144. Calculator App
+145. Student Management System
+146. Bank Management System
+147. Online Quiz App
+148. Employee Payroll System
+149. File Compression Tool
+150. Chat Application
+151. E-commerce Backend
+152. Hospital Management System
+153. Library Management System
+154. Inventory Management System
+155. REST API with Spring Boot & MySQL

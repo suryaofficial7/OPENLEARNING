@@ -1,0 +1,146 @@
+===========================================
+📱 REACT NATIVE: BASIC TO ADVANCED TOPICS
+===========================================
+
+👉 INTRODUCTION
+1. What is React Native?
+2. React Native vs React.js
+3. Setting Up Development Environment (Expo CLI & React Native CLI)
+4. Folder Structure of a React Native App
+5. Writing Your First App
+
+👉 CORE CONCEPTS
+6. JSX in React Native
+7. Components (Functional & Class)
+8. Props and State
+9. Styling with StyleSheet
+10. Flexbox in React Native
+11. Platform-Specific Code (iOS vs Android)
+12. View, Text, Image, ScrollView, TextInput
+13. Button, Pressable, TouchableOpacity, etc.
+
+👉 NAVIGATION
+14. React Navigation Library
+15. Stack Navigator
+16. Tab Navigator (Bottom Tabs, Material Tabs)
+17. Drawer Navigation
+18. Passing Data Between Screens
+19. Navigation Params and Route Props
+
+👉 STATE MANAGEMENT
+20. useState Hook
+21. useEffect Hook
+22. Context API
+23. useReducer
+24. Redux (with Redux Toolkit)
+25. MobX (optional)
+26. Zustand / Jotai (lightweight alternatives)
+
+👉 FORMS AND USER INPUT
+27. TextInput Handling
+28. Controlled vs Uncontrolled Inputs
+29. Form Validation with Formik + Yup
+30. KeyboardAvoidingView
+31. Handling Keyboard Events
+
+👉 HTTP & API CALLS
+32. Fetch API
+33. Axios
+34. Calling REST APIs
+35. useEffect for data fetching
+36. Error Handling & Loaders
+
+👉 ASYNC STORAGE & LOCAL DATABASE
+37. AsyncStorage (local key-value storage)
+38. MMKV Storage
+39. SQLite in React Native
+40. Realm Database
+41. WatermelonDB
+
+👉 NATIVE MODULES & DEVICE INTEGRATION
+42. Linking & Permissions (react-native-permissions)
+43. Camera Access (expo-camera or react-native-camera)
+44. File System Access (expo-file-system / react-native-fs)
+45. Device Info (Battery, Orientation, Network)
+46. Location & Maps (expo-location, react-native-maps)
+47. Push Notifications (expo-notifications, FCM)
+48. Media (Audio, Video)
+49. Contacts, Calendar, Sensors
+
+👉 ANIMATIONS
+50. Animated API (react-native core)
+51. Reanimated (v2)
+52. Lottie Animations
+53. Layout Animations
+54. Gesture Handler
+
+👉 EXPO VS REACT NATIVE CLI
+55. Expo Basics & Managed Workflow
+56. Bare Workflow
+57. Building Apps with Expo Go
+58. Ejecting from Expo
+59. Expo Dev Tools
+
+👉 AUTHENTICATION
+60. Login & Signup Screens
+61. Firebase Auth Integration
+62. Google Sign-in
+63. Facebook Login
+64. JWT Tokens
+65. Secure Storage of Tokens
+
+👉 FIREBASE INTEGRATION
+66. Firebase Authentication
+67. Firestore Database
+68. Firebase Storage (Images, Files)
+69. Firebase Cloud Messaging (Push Notifications)
+
+👉 PERFORMANCE & DEBUGGING
+70. Debugging with Flipper
+71. Profiling App Performance
+72. Optimizing FlatList
+73. Memoization (React.memo, useMemo, useCallback)
+74. Lazy Loading Screens
+75. Splash Screens
+
+👉 TESTING IN REACT NATIVE
+76. Unit Testing with Jest
+77. Testing Components with React Native Testing Library
+78. E2E Testing with Detox
+
+👉 BUILDING & DEPLOYMENT
+79. Building APKs and AABs
+80. iOS Builds (Xcode setup)
+81. OTA Updates with Expo
+82. Code Signing & Keystores
+83. App Store / Play Store Submission
+84. Release Channels (Expo)
+85. CI/CD for React Native (Fastlane, EAS Build)
+
+👉 ADVANCED TOPICS
+86. Deep Linking
+87. Dynamic Theming (Dark Mode Support)
+88. Multilingual Support (i18n)
+89. Code Push (Live Updates)
+90. Background Tasks
+91. Offline-first Design
+92. Integrating Native SDKs
+93. Writing Native Modules (Java/Kotlin/Swift)
+
+👉 UI KITS AND COMPONENT LIBRARIES
+94. NativeBase
+95. React Native Paper
+96. React Native Elements
+97. UI Kitten
+98. Lottie
+99. Shimmer Placeholders
+
+👉 BONUS PROJECT IDEAS
+100. ToDo App
+101. News App (using News API)
+102. Chat App with Firebase
+103. Food Delivery UI
+104. E-commerce App
+105. Instagram / Twitter Clone
+
+===========================================

@@ -1,0 +1,121 @@
+===========================================
+🐹 GOLANG (GO LANGUAGE) TOPICS: BASIC TO ADVANCED
+===========================================
+
+👉 INTRODUCTION & SETUP
+1. What is Go Language?
+2. Installing Go
+3. Setting up GOPATH and Workspace
+4. Go Command Basics (go run, go build, go mod)
+5. Creating Your First Go Program
+6. Go Playground (online compiler)
+
+👉 BASIC SYNTAX
+7. Data Types (int, float, string, bool, byte, rune)
+8. Variables (var, short declaration :=)
+9. Constants (const)
+10. Operators (Arithmetic, Comparison, Logical, Bitwise)
+11. Type Conversion
+12. Comments (Single-line, Multi-line)
+13. Input/Output (fmt package)
+14. Strings and String Functions
+15. String Formatting (fmt.Sprintf)
+
+👉 CONTROL STRUCTURES
+16. if, else if, else
+17. switch and case
+18. for Loops (standard, while-like, range-based)
+19. break, continue, goto
+
+👉 FUNCTIONS
+20. Function Declaration
+21. Parameters and Return Values
+22. Multiple Return Values
+23. Named Return Values
+24. Variadic Functions
+25. Anonymous Functions & Closures
+26. Recursion
+27. Defer Statement
+28. Panic and Recover (Error Handling)
+
+👉 ARRAYS, SLICES, MAPS
+29. Arrays in Go
+30. Slices (dynamic arrays)
+31. Slice Operations (append, copy, slicing)
+32. Multidimensional Slices
+33. Maps (key-value pairs)
+34. Map Operations (add, update, delete)
+
+👉 STRUCTURES & POINTERS
+35. Structs (Custom Types)
+36. Nested Structs
+37. Struct Tags and JSON
+38. Pointers (with *, &)
+39. Pointer to Structs
+
+👉 METHODS & INTERFACES
+40. Methods on Structs
+41. Interfaces in Go
+42. Empty Interface (interface{})
+43. Type Assertions
+44. Type Switch
+
+👉 PACKAGES & MODULES
+45. Creating and Using Packages
+46. go mod (Module System)
+47. Import Paths
+48. Third-party Packages
+
+👉 CONCURRENCY (Go's Biggest Power)
+49. Goroutines (go keyword)
+50. Channels (unbuffered, buffered)
+51. Channel Direction (send-only, receive-only)
+52. Select Statement
+53. WaitGroups (sync package)
+54. Mutexes and Locks
+55. Deadlocks and Race Conditions
+
+👉 FILE HANDLING
+56. Reading Files
+57. Writing Files
+58. Working with os and ioutil packages
+
+👉 ERROR HANDLING
+59. Errors in Go
+60. Creating Custom Errors
+61. Handling Errors Gracefully
+
+👉 ADVANCED TOPICS
+62. Reflection (reflect package)
+63. Embedding Structs and Interfaces
+64. Generics (Go 1.18+)
+65. Context Package (for timeouts, cancellation)
+66. Testing in Go (testing package)
+67. Benchmarking
+68. JSON Encoding/Decoding
+69. HTTP Server and Routing (net/http)
+70. REST API in Go
+71. Working with Databases (sql, gorm, pgx)
+72. Dependency Injection (Wire, Fx)
+
+👉 TOOLS & DEPLOYMENT
+73. go fmt (Formatter)
+74. go vet (Code Analyzer)
+75. go run/build/install/test
+76. Cross Compilation
+77. Building CLI Tools
+78. Using Docker with Go
+79. Versioning and Go Modules
+80. Deployment Strategies
+
+BONUS:
+81. Real-world Projects in Go
+82. Building Microservices with Go
+83. Web Development with Fiber, Gin, Echo
+84. GraphQL with Go
+85. WebSockets and Streaming
+86. Writing Middleware
+87. Authentication (JWT, OAuth)
+88. Logging and Monitoring (Zap, Logrus, Prometheus)
+
+===========================================

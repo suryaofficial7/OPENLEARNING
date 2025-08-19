@@ -1,0 +1,213 @@
+
+PYTHON FULL COURSE TOPICS (BASIC TO ADVANCED)
+
+BASICS:
+1. Introduction to Python
+2. Installation and Setup
+3. Python IDEs (IDLE, VSCode, PyCharm)
+4. First Python Program (print())
+5. Comments and Docstrings
+6. Variables and Data Types
+7. Type Casting
+8. Input and Output
+9. Arithmetic Operators
+10. Assignment Operators
+11. Comparison Operators
+12. Logical Operators
+13. Identity & Membership Operators
+14. Bitwise Operators
+15. type(), id(), isinstance()
+
+CONTROL STRUCTURES:
+16. if, else, elif
+17. Nested Conditions
+18. Loops: for, while
+19. break, continue, pass
+20. Loop with else block
+21. range() function
+22. Pattern Printing
+
+DATA STRUCTURES:
+Strings:
+23. String Basics
+24. String Methods (split, replace, find, etc.)
+25. String Slicing and Formatting (f-strings, %, .format)
+
+Lists:
+26. Creating Lists
+27. Indexing and Slicing
+28. List Methods (append, extend, pop, etc.)
+29. List Comprehension
+
+Tuples:
+30. Creating Tuples
+31. Tuple Operations
+32. Tuple Unpacking
+
+Sets:
+33. Set Creation
+34. Set Methods (union, intersection, difference, etc.)
+
+Dictionaries:
+35. Creating Dictionaries
+36. Dictionary Methods (get, items, keys, etc.)
+37. Nested Dictionaries
+38. Dictionary Comprehension
+
+FUNCTIONS:
+39. Defining Functions
+40. Arguments and Parameters
+41. Default Arguments
+42. *args and **kwargs
+43. Return Statement
+44. Lambda Functions
+45. Scope: Local, Global
+46. global & nonlocal
+47. Recursion
+48. Function Annotations
+49. Decorators
+50. Closures
+
+OBJECT-ORIENTED PROGRAMMING (OOP):
+51. Classes and Objects
+52. __init__ Constructor
+53. Instance and Class Variables
+54. Instance, Class, Static Methods
+55. Inheritance (Single, Multiple, Multilevel)
+56. Method Overriding
+57. Encapsulation and Abstraction
+58. super() function
+59. Dunder Methods (__str__, __eq__, etc.)
+60. Polymorphism
+
+ADVANCED PYTHON CONCEPTS:
+61. Iterators & Generators
+62. yield Keyword
+63. Map, Filter, Reduce
+64. Zip and Enumerate
+65. List/Dict/Set Comprehensions
+66. Walrus Operator (:=)
+67. Type Hints and Annotations
+68. *args vs **kwargs
+69. Context Managers (with statement)
+70. __main__ and Script Execution
+71. Monkey Patching
+
+MODULES & PACKAGES:
+72. Importing Modules
+73. Standard Library Modules (math, os, sys, etc.)
+74. Creating and Using Packages
+75. __init__.py
+76. pip and PyPI
+77. Virtual Environments (venv, virtualenv)
+78. requirements.txt
+79. External Libraries (requests, pandas, etc.)
+
+EXCEPTION HANDLING:
+80. try, except, else, finally
+81. Built-in Exceptions
+82. raise Keyword
+83. Custom Exceptions
+
+FILE HANDLING:
+84. Reading and Writing Files
+85. File Modes (r, w, a, rb, wb)
+86. with Statement for File Handling
+87. JSON Handling
+
+WORKING WITH LIBRARIES:
+88. datetime
+89. math
+90. random
+91. os, shutil
+92. sys
+93. time
+94. collections
+95. itertools
+96. functools
+
+REGULAR EXPRESSIONS:
+97. re Module
+98. match(), search(), findall(), sub()
+99. Meta Characters and Sequences
+
+WEB SCRAPING:
+100. Introduction to Web Scraping
+101. requests Module
+102. BeautifulSoup Basics
+103. Navigating HTML Tags
+104. Parsing Tables
+105. Handling Pagination
+
+DATA ANALYSIS (NumPy, Pandas):
+106. NumPy Basics
+107. NumPy Arrays & Operations
+108. Pandas Basics
+109. DataFrames & Series
+110. Reading/Writing CSV/Excel
+111. Data Cleaning & Filtering
+112. Grouping and Aggregation
+113. Merging and Joining DataFrames
+
+DATA VISUALIZATION:
+114. Matplotlib Basics
+115. Line, Bar, Pie, Scatter Charts
+116. Seaborn for Advanced Charts
+
+WEB DEVELOPMENT:
+117. Introduction to Web Frameworks
+118. Flask Basics
+119. Flask Routing, Templates
+120. Handling Forms and Requests
+121. Django Basics
+122. Models, Migrations
+123. Admin Panel
+124. Django Forms
+
+APIs:
+125. REST API Concepts
+126. Creating APIs with Flask/Django
+127. Consuming APIs using requests
+128. CRUD via API
+
+SECURITY:
+129. Password Hashing
+130. JWT Authentication
+131. OAuth Basics
+132. CSRF & XSS
+133. HTTPS and SSL
+
+TESTING:
+134. unittest Framework
+135. pytest Basics
+136. Mocking and Patching
+137. Test Coverage
+
+MULTITHREADING & MULTIPROCESSING:
+138. threading Module
+139. multiprocessing Module
+140. GIL (Global Interpreter Lock)
+141. AsyncIO Basics
+
+DEPLOYMENT:
+142. Packaging Python Projects
+143. setup.py, build, dist
+144. Heroku Deployment
+145. Docker Basics
+146. CI/CD (GitHub Actions, Jenkins)
+
+PROJECTS:
+147. Calculator App
+148. To-Do List CLI
+149. Weather App (API)
+150. URL Shortener
+151. Blog App with Flask
+152. Portfolio Website
+153. REST API Project
+154. Chat App
+155. E-commerce Backend
+156. Resume Builder CLI
+157. Data Analysis Dashboard
+158. File Organizer
+159. Quiz App
+160. Full Stack Web App with Auth

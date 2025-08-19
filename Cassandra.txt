@@ -1,0 +1,151 @@
+====================================================
+🔰 INTRODUCTION TO CASSANDRA
+====================================================
+1. What is Apache Cassandra?
+2. Features of Cassandra
+3. Use Cases of Cassandra
+4. Cassandra vs RDBMS
+5. Cassandra vs MongoDB, HBase, DynamoDB
+
+====================================================
+📦 ARCHITECTURE & DESIGN
+====================================================
+6. Peer-to-Peer Architecture
+7. Nodes, Data Centers, Clusters
+8. Gossip Protocol
+9. Snitches and Seed Nodes
+10. Partitioners (RandomPartitioner, Murmur3Partitioner)
+11. Virtual Nodes (vNodes)
+12. Token Ranges
+13. Consistency Levels (ONE, QUORUM, ALL, etc.)
+14. Eventual Consistency Model
+15. Tunable Consistency
+
+====================================================
+🗃️ DATA MODELING
+====================================================
+16. Keyspaces
+17. Tables (Column Families)
+18. Rows and Columns
+19. Partition Keys
+20. Clustering Columns
+21. Primary Keys (Composite and Compound)
+22. Static Columns
+23. Collection Data Types (List, Set, Map)
+24. User Defined Types (UDTs)
+25. Counter Columns
+26. Lightweight Transactions (LWT)
+27. Data Modeling Best Practices
+28. Denormalization in Cassandra
+
+====================================================
+🧑‍💻 CQL (Cassandra Query Language)
+====================================================
+29. Basic CQL Syntax
+30. Creating Keyspace
+31. Creating Tables
+32. Inserting Data
+33. Updating and Deleting Data
+34. SELECT Queries with WHERE clause
+35. Filtering (ALLOW FILTERING)
+36. Batches
+37. Indexes (Primary, Secondary)
+38. Materialized Views
+39. CQLSH Shell
+
+====================================================
+⚙️ INTERNALS & STORAGE ENGINE
+====================================================
+40. SSTables (Sorted String Tables)
+41. Memtable
+42. Commit Log
+43. Bloom Filters
+44. Compaction
+45. Tombstones
+46. Hinted Handoff
+47. Read Repair
+48. Anti-Entropy and Merkle Trees
+
+====================================================
+🔐 SECURITY & ACCESS
+====================================================
+49. Authentication and Authorization
+50. Role-Based Access Control (RBAC)
+51. Data Encryption
+52. Audit Logging
+
+====================================================
+🔁 REPLICATION & CONSISTENCY
+====================================================
+53. Replication Factor
+54. Strategy (SimpleStrategy, NetworkTopologyStrategy)
+55. Consistency Level Tradeoffs
+56. Read and Write Paths in Cassandra
+57. Quorum Reads and Writes
+
+====================================================
+🛠️ OPERATIONS & ADMINISTRATION
+====================================================
+58. Installing Cassandra
+59. Cassandra.yaml Configuration
+60. nodetool Commands
+61. Backup and Restore
+62. Monitoring (with Prometheus/Grafana)
+63. Cassandra Logs
+64. Repair Process
+65. Rolling Restarts
+66. Performance Tuning
+67. Adding/Removing Nodes
+68. Upgrading Cassandra
+
+====================================================
+🧰 TOOLS & INTEGRATIONS
+====================================================
+69. cqlsh CLI
+70. DataStax Studio
+71. Apache Spark with Cassandra
+72. Kafka with Cassandra
+73. Spring Boot with Cassandra
+74. Cassandra Drivers (Java, Python, Node.js, etc.)
+75. Cassandra REST APIs
+
+====================================================
+📈 PERFORMANCE & SCALABILITY
+====================================================
+76. Write and Read Scalability
+77. Horizontal Scaling
+78. Capacity Planning
+79. Load Balancing
+80. Latency Optimization
+81. Data Modeling for Performance
+
+====================================================
+🎯 ADVANCED TOPICS
+====================================================
+82. Gossip and Failure Detection
+83. Lightweight Transactions (LWT)
+84. Change Data Capture (CDC)
+85. Time-To-Live (TTL)
+86. Time Series Data in Cassandra
+87. Handling Large Partitions
+88. Multi-Region Deployments
+89. Consistency vs Availability Tuning
+90. Repair Scheduling (Incremental Repairs)
+91. Cassandra Internals (Threading, Hints)
+
+====================================================
+🧪 TESTING & DEPLOYMENT
+====================================================
+92. Local Deployment (Docker)
+93. Testing with CassandraUnit
+94. Data Migration Strategies
+95. Schema Evolution
+96. CI/CD with Cassandra
+
+====================================================
+📚 LEARNING & CERTIFICATION
+====================================================
+97. Apache Cassandra Documentation
+98. DataStax Academy Free Courses
+99. Cassandra Certification Paths
+100. Common Interview Questions in Cassandra
